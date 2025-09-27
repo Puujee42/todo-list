@@ -7,7 +7,7 @@ export function TodoList(props){
         <>
             {fileteredTodoList.map((todo,todoIndex)=>{
                 return(
-                    <TodoCard key={todoIndex} todoIndex = {todoIndex} {...props} todo={todo} />
+                    <TodoCard key={todoIndex} todoIndex = {todos.findIndex(val=>val.input === todo.input)} {...props} todo={todo} />
                 )
             })}
         </>
